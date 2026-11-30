@@ -7,7 +7,7 @@ import {
   ArrowLeft, Mail, Phone, MapPin, Calendar, FileText,
   CheckCircle, XCircle, ClipboardList, GraduationCap,
   ShieldCheck, FileCheck, BookOpen, Link2, Trash2, Clock, Download,
-  ShieldAlert, ThumbsUp, ThumbsDown, ChevronRight, Send, KeyRound,
+  ShieldAlert, ThumbsUp, ThumbsDown, ChevronRight, Send, KeyRound, Pencil,
 } from 'lucide-react';
 import { ACCOUNTABILITY_LABELS, ACCOUNTABILITY_COLORS } from '@/types';
 import AppShell from '@/components/AppShell';
@@ -569,6 +569,7 @@ export default function TeamMemberPage() {
   const [newPassword, setNewPassword] = useState('');
   const [setPasswordStatus, setSetPasswordStatus] = useState<'idle' | 'saving' | 'done' | 'error'>('idle');
   const [setPasswordError, setSetPasswordError] = useState('');
+  const [editingRole, setEditingRole] = useState(false);
   const canManage = user?.role === 'admin' || user?.role === 'manager';
   const isAdmin = user?.role === 'admin';
 
@@ -662,8 +663,32 @@ export default function TeamMemberPage() {
         <div className="card mb-6 flex items-start gap-5 p-6">
           <Avatar employee={employee} size="xl" />
           <div className="flex-1">
-            <div className="text-xs uppercase tracking-wider text-ink-400">
-              {ROLE_LABELS[employee.role]}
+            <div className="flex items-center gap-2">
+              {editingRole && canManage ? (
+                <select
+                  autoFocus
+                  defaultValue={employee.role}
+                  onChange={(e) => {
+                    updateEmployee(employee.id, { role: e.target.value as Employee['role'] });
+                    setEditingRole(false);
+                  }}
+                  onBlur={() => setEditingRole(false)}
+                  className="text-xs uppercase tracking-wider rounded border border-ink-200 bg-white px-2 py-0.5 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+                >
+                  {(Object.entries(ROLE_LABELS) as [Employee['role'], string][]).map(([value, label]) => (
+                    <option key={value} value={value}>{label}</option>
+                  ))}
+                </select>
+              ) : (
+                <>
+                  <span className="text-xs uppercase tracking-wider text-ink-400">{ROLE_LABELS[employee.role]}</span>
+                  {canManage && (
+                    <button onClick={() => setEditingRole(true)} className="text-ink-300 hover:text-cyan-500 transition">
+                      <Pencil size={11} />
+                    </button>
+                  )}
+                </>
+              )}
             </div>
             <h1 className="text-3xl font-bold text-ink-700">{fullName(employee)}</h1>
             <div className="mt-3 grid gap-1 text-sm sm:grid-cols-2">
