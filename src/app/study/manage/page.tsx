@@ -105,11 +105,12 @@ export default function StudyManagePage() {
   }
 
   const filtered = useMemo(() => {
-    const q = search.toLowerCase();
+    const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const q = norm(search);
     return cards.filter((c) => {
       const effectiveCat = pending.categories[c.id] ?? c.category;
       if (filterCat && effectiveCat !== filterCat) return false;
-      if (q && !c.drink.toLowerCase().includes(q) && !effectiveCat.toLowerCase().includes(q)) return false;
+      if (q && !norm(c.drink).includes(q) && !norm(effectiveCat).includes(q)) return false;
       return true;
     });
   }, [cards, search, filterCat, pending]);

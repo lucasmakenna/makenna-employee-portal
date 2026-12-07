@@ -84,7 +84,7 @@ const CATEGORIES = [
 ];
 
 function normalize(name: string): string {
-  return name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return name.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
 const TOP_21_KEYS = new Set(TOP_21_DRINKS.map(normalize));
