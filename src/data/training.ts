@@ -2235,6 +2235,194 @@ export const STATIONS: TrainingStation[] = [
       },
     ],
   },
+
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    id: 'food-station',
+    name: 'Section 12 — Food Station Training',
+    description: 'Section 12 — Food station orientation, prep, menu builds, and daily routines. Completed after the 14-day barista training.',
+    order: 12,
+    contentVersion: 1,
+    updatedAt: '2026-12-15T00:00:00Z',
+    skills: [
+
+      // ── Part 1: Station Orientation ────────────────────────────────────
+      {
+        id: 'fs-1',
+        name: 'Food station zones and layout',
+        description: 'Know the four food station zones and what happens in each one. Every store uses the same zones so any barista can work any food station.',
+        estimatedMinutes: 15,
+        competencyCriteria: [
+          'Prep station — where avocado mash, Makenna Sauce, and egg prep happen. Inside holds mayo, pesto, fresh eggs, boiled egg prep, lime juice, avocados, and chili paste.',
+          'Sota station — where everything is heated and built. Holds the Sota ovens, parchment, and seasoning shakers.',
+          'Build table — where avocado toasts are built and hot food is wrapped and sent out. Holds the wrap organizer, utensil station, and take-out boxes.',
+          'Fridge under the Sota — quick-grab ingredients for breakfast sandwiches: all breads, cream cheese, bacon, sausage, American cheese, Makenna Sauce, and prepped fresh eggs.',
+          'Knows that Santa Monica needed an extra table at the build zone. Layouts vary by store, but zones stay the same.',
+        ],
+      },
+      {
+        id: 'fs-2',
+        name: 'Food station equipment overview',
+        description: 'Identify and know the purpose of the key tools at the food station. Equipment ordering is a manager task; baristas need to know what every tool is for.',
+        estimatedMinutes: 15,
+        competencyCriteria: [
+          'Red scoop (#24 thumb-press disher) — portions avocado mash. 1 red scoop = 1 portion.',
+          'Sandwich spreader — spreads avocado mash edge to edge.',
+          'Avocado slicer — slices, pits, and scoops in one tool.',
+          'Avocado masher — mashes the batch in the mixing bowl.',
+          'Kitchen scale — used with the Tare method for all prep.',
+          'Egg slicer — slices boiled eggs. Lay 1 egg on its side and press.',
+          'Parchment cup — holds the egg in the Sota during 2. EGG & PROTEIN.',
+          'Metal fork — pokes the yolk 3 times before the egg goes in the Sota.',
+          'Large metal spoon — scoops the cooked egg out of the parchment cup.',
+          'Squeeze bottle (32 oz, wide tip) — holds Makenna Sauce at the station.',
+          'Oil squeeze bottle (12 oz) — holds olive oil. Only 2 in rotation.',
+          'Seasoning shakers — one for Everything Bagel Seasoning, one for chili flakes.',
+          'Uses a 16 oz Makenna cup for fresh egg prep until a plastic container with handle and spout is sourced. Never uses the glass egg container on a busy line.',
+        ],
+      },
+      {
+        id: 'fs-3',
+        name: 'TurboChef Sota settings',
+        description: 'Know all four Sota settings by name, what each one is used for, and the exact name to use when programming a new oven.',
+        estimatedMinutes: 15,
+        competencyCriteria: [
+          '1. TOAST — 0:30 at 100% (upper air 80%, lower air 40%, microwave 20%). Used for bread on The Breaky, The Big Kahuna, and The Cali Sunrise.',
+          '2. EGG & PROTEIN — 0:55 at 100% (upper 10%, lower 10%, microwave 60%). Cooks the egg and protein for all breakfast sandwiches.',
+          '3. CHEESE MELTER — 0:15 at 100% (upper 100%, lower 10%, microwave 30%). Melts the American cheese on the built sandwich.',
+          'BREAD TOAST AVO — 0:40 at 100% (upper 80%, lower 40%, microwave 20%). Toasts sourdough for avocado toasts and bagels for The PCH.',
+          'Programs setting names exactly as written — recipe cards reference the oven by these names.',
+          'Knows that on a stronger Sota, 2. EGG & PROTEIN can cook 2 eggs and 2 proteins at once.',
+        ],
+      },
+
+      // ── Part 2: Prep ───────────────────────────────────────────────────
+      {
+        id: 'fs-4',
+        name: 'Avocado Mash — prep and quantities',
+        description: 'Make avocado mash to spec using the Tare method. Know the amounts for a full and half batch, and the shelf life rule.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Full batch: 6 avocados, 30g ReaLime juice, 1 tsp salt (4 of the ¼ tsp), ½ tsp pepper. Half batch: 3 avocados, 15g lime, ½ tsp salt, ¼ tsp pepper.',
+          'Tare method: set bowl on scale → press Tare (reads 0) → add ingredient to weight → press Tare before next ingredient. Screen reads 0 before every ingredient goes in.',
+          'Prep: open, pit, and scoop avocados into the metal mixing bowl with the avocado slicer. Weigh lime, then salt and pepper. Mash until smooth.',
+          'Never makes more than 6 avocados at a time — larger batches brown before they are used.',
+          'Covers with the airtight lid. Good for 1 day only — browns by the next day. Makes mash in the morning and again through the day as needed.',
+          'Moves into 16 or 32 oz deli containers as the line needs it.',
+        ],
+      },
+      {
+        id: 'fs-5',
+        name: 'Makenna Sauce — prep and quantities',
+        description: 'Make Makenna Sauce to spec using the Tare method. Know the recipe, shelf life, and how to fill and store the squeeze bottle.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Recipe: 600g mayo (Best Foods), 100g pesto (Arrezzio), 80g Calabrian chili paste, 30g ReaLime juice, ½ tsp salt, ½ tsp pepper. Makes one 32 oz deli container.',
+          'Sets a 32 oz deli container on the scale. Tares. Weighs in each ingredient, pressing Tare between each. Uses a clean spoon for the pesto and chili paste.',
+          'Mixes with a spatula until no streaks show through the clear sides.',
+          'Funnels the sauce into a 32 oz squeeze bottle with the tip cut wide.',
+          'Makes a second container as backup. Date-dots it and puts it in the fridge.',
+          'Makenna Sauce keeps 5 days in the fridge.',
+        ],
+      },
+      {
+        id: 'fs-6',
+        name: 'Egg prep — boiled eggs and fresh eggs',
+        description: 'Prep both types of eggs correctly. Know the slicing method for boiled eggs and the yolk-check rule for fresh eggs.',
+        estimatedMinutes: 15,
+        competencyCriteria: [
+          'Sliced boiled eggs: take one egg sleeve from the Sysco box. Cut the top off with scissors. Drain liquid into the sink. Lay 1 egg on its side in the egg slicer and press. Keep slices together and move the whole sliced egg into a 32 oz deli container. Each egg stays whole until it gets fanned onto a toast.',
+          'Fresh egg prep: crack 10 fresh eggs into the egg prep container, cracking each one low, close to the bottom. Checks every yolk — if a yolk breaks, that batch cannot be used.',
+          'Uses a 16 oz Makenna cup for the fresh egg container until a plastic one with a handle and spout is sourced.',
+        ],
+      },
+
+      // ── Part 3: Menu Builds ────────────────────────────────────────────
+      {
+        id: 'fs-7',
+        name: 'Food station build technique — core rules',
+        description: 'Know the shared techniques that apply to every food item: parchment, toasting, egg prep, counting passes, and how to finish and send each item.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Fresh parchment every time — every item gets its own sheet. Never reuses parchment from the last order.',
+          'Toast the bread: lay bread face down on parchment, slide into Sota, run the correct setting. Avocado toasts get both sides toasted: run BREAD TOAST AVO, flip the bread, run it again.',
+          'Cook egg and protein: protein on the left side of parchment (3 bacon slices folded and fanned, or 1 sausage patty). Parchment cup on the right side with 1 tbsp olive oil. Drop 1 cracked egg into the cup. POKE YOLK 3 TIMES WITH A METAL FORK. Run 2. EGG & PROTEIN. A whole yolk bursts in the Sota.',
+          'Enough oil is critical — it makes the egg sizzle. Too little and it steams and bursts.',
+          'Build the sandwich: flip bread open-faced, thin layer of butter on the top half, stack the bottom half (protein → egg → American cheese), run 3. CHEESE MELTER, then finish per the recipe card.',
+          'Counting passes: 1 pass = 1 trip across the item, left to right. Over and back = 2 passes. 4 passes of Makenna Sauce = 4 lines of sauce. Same rule for balsamic glaze. Counts lines, not hand motions.',
+          'Finishing: breakfast sandwiches (Breaky, Big Kahuna) → wrap in foil, into a pastry bag. Toasts and Cali Sunrise → fresh parchment in a brown take-out box. Seasoning from shaker: even layer, no piles.',
+        ],
+      },
+      {
+        id: 'fs-8',
+        name: 'Menu items — avocado toasts: Avo Good Day and The Morning Swell',
+        description: 'Build both avocado toast items to spec.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Avo Good Day: 1 slice sourdough, BREAD TOAST AVO on both sides → 2 red scoops avocado mash, spread edge to edge → customer\'s choice of chili flakes, Everything Bagel Seasoning, or both → parchment in a brown take-out box.',
+          'The Morning Swell: 1 slice sourdough, BREAD TOAST AVO on both sides → 2 red scoops mash, spread → even layer of Everything Bagel Seasoning → 1 handful arugula → 1 sliced egg fanned down the middle → chili flakes and Everything Bagel Seasoning sprinkled on top → 5 passes balsamic glaze → parchment in a brown take-out box.',
+        ],
+      },
+      {
+        id: 'fs-9',
+        name: 'Menu items — breakfast sandwiches: The Breaky and The Big Kahuna',
+        description: 'Build both breakfast sandwiches to spec. Know the bread and protein choices for each.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'The Breaky — bread choice: croissant, plain bagel, everything bagel, jalapeño cheddar bagel, ciabatta, or English muffin. Protein: bacon or sausage. Steps: 1. TOAST → 2. EGG & PROTEIN → butter on top half → stack bottom (protein, egg, American cheese) → 3. CHEESE MELTER → 4 passes Makenna Sauce → close → wrap in foil, into pastry bag.',
+          'The Big Kahuna — plain bagel standard, customer\'s choice of bagel. Steps: 1. TOAST → 2. EGG & PROTEIN (both bacon AND sausage) → butter on top half → stack bottom (bacon, sausage, egg, American cheese) → 3. CHEESE MELTER → 4 passes Makenna Sauce → 1 red scoop avocado mash spread on the buttered top half → close → wrap in foil, into pastry bag.',
+        ],
+      },
+      {
+        id: 'fs-10',
+        name: 'Menu items — The Cali Sunrise and The PCH',
+        description: 'Build The Cali Sunrise and The PCH to spec.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'The Cali Sunrise — ciabatta roll standard. Protein: bacon or sausage. Steps: 1. TOAST → same egg/protein/butter/cheese/melt as The Breaky (steps 2–7) → 4 passes Makenna Sauce → 1 handful arugula on the cheese side → 2 red scoops avocado mash on the buttered side → close → cut in half diagonally → parchment in a brown take-out box.',
+          'The PCH — plain bagel standard. Steps: BREAD TOAST AVO once → 2 tbsp cream cheese, thin even layer on the cut sides → 1 red scoop avocado mash spread over the cream cheese → bacon add-on: 3 slices on top → serve open-faced, both halves on parchment in a brown take-out box.',
+        ],
+      },
+
+      // ── Part 4: Routines & Ordering ────────────────────────────────────
+      {
+        id: 'fs-11',
+        name: 'Morning and night prep routine',
+        description: 'Know every morning and night prep task and the sign-off checklist. The goal is to open fully stocked so the first rush never waits on prep.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Morning: make 1 batch avocado mash (2 if avocado toast is busy). Make 2 containers Makenna Sauce — fill the 32 oz squeeze bottle, keep second as backup. Prep 2 containers fresh eggs (20 eggs). Pre-slice bagels, English muffins, and croissants into bread tubs. Check every protein and cheese tub is stocked; restock FIFO and update date dots.',
+          'Night: move arugula into 8 qt tubs and date them (good for 3 days; 1 at station, 1 backup). Slice 15 boiled eggs into 2 deli containers (1 at station, 1 backup). Refill olive oil squeeze bottle (only 2 in rotation). Slice enough ciabatta rolls to fill the ciabatta container. Cut the 3–4 small end slices off each sourdough loaf — only whole slices go in the container by the station.',
+          'Sign-off checklist: avocado mash made and covered ☐ · Makenna Sauce bottle full, backup in fridge ☐ · fresh eggs prepped (2 containers) ☐ · breads pre-sliced and in tubs ☐ · proteins and cheese stocked, date dots current ☐ · arugula tubs filled and dated ☐ · boiled eggs sliced (2 containers) ☐ · oil bottle full, only 2 in rotation ☐ · ciabatta and sourdough prepped ☐',
+        ],
+      },
+      {
+        id: 'fs-12',
+        name: 'Ingredient ordering — Sysco, Vons Business, and Bread Lounge',
+        description: 'Know the three ingredient vendors, the key items and Sysco codes, and the Bread Lounge ordering schedule. Ordering is placed by the Store Manager.',
+        estimatedMinutes: 20,
+        competencyCriteria: [
+          'Sysco: order on the store\'s own account. 12-case minimum for free delivery. Key items and codes — avocados: 2519656 · salt: 7172848 · pepper: 5935689 · mayo: 4565867 · pesto: 8611221 · boiled eggs: 7199866 · fresh eggs: 7180341 · Everything Bagel Seasoning: 7088229 or 7262961 · chili flakes: 9806423 · arugula: 5142072 · sliced croissant bread: 5221809 · English muffins: 7230068 · sausage: 1589290 · bacon: 2536555 · olive oil: 7064341 · American cheese: 5132244 · cream cheese: 4507432.',
+          'Vons Business: create a Vons Business account at business.vons.com. Key items — ReaLime juice, Calabrian chili paste (Divina), Thomas plain and everything bagels, jalapeño cheddar bagels, balsamic glaze (Bertolli), and Kerrygold butter. If Vons Business doesn\'t deliver to the store, use Instacart or DoorDash from the nearest Vons.',
+          'Bread Lounge: each store makes its own wholesale account. Delivers to all current stores except Isla Vista. Order by 7:00 AM Monday → Wednesday delivery; order by 7:00 AM Tuesday → Thursday delivery. Starting order: 10 sourdough loaves (2.4 lb Country Loaf, sliced) and 150 ciabatta squares (4×4). Needs Seller\'s Permit number, billing address, delivery photos, and signed Authorization form from bread-lounge-wholesale.netlify.app.',
+        ],
+      },
+      {
+        id: 'fs-13',
+        name: 'Food station sign-off — trainer observation',
+        description: 'Trainer observes the employee complete a full food station shift: opening prep, all menu items, and closing tasks.',
+        estimatedMinutes: 60,
+        competencyCriteria: [
+          'Completes morning prep without prompting: mash, sauce, eggs, bread, proteins.',
+          'Builds each menu item (Avo Good Day, Morning Swell, Breaky, Big Kahuna, Cali Sunrise, PCH) correctly and consistently.',
+          'Pops every yolk before it goes into the Sota. Never reuses parchment.',
+          'Counts passes correctly (lines, not hand motions).',
+          'Completes night prep and signs off the full checklist.',
+          'Trainer confirms employee is cleared to work the food station independently.',
+        ],
+      },
+    ],
+  },
 ];
 
 // ─── Helper utilities ──────────────────────────────────────────────────────
