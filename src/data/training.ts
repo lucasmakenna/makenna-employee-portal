@@ -2423,6 +2423,255 @@ export const STATIONS: TrainingStation[] = [
       },
     ],
   },
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    id: 'kona-shift-lead',
+    name: 'Kona Shift Lead Trainer Guide',
+    description: 'Trainer-facing guide for the two-week Kona Shift Lead training program. Uses the GROW method. Visible to trainers, managers, and admins only.',
+    order: 13,
+    trainerOnly: true,
+    contentVersion: 1,
+    updatedAt: '2026-12-16T00:00:00Z',
+    skills: [
+
+      // ── Section 1: Creating the Makenna Experience ─────────────────────
+      {
+        id: 'ksl-1',
+        name: 'Your role at Makenna — the shift-lead mindset',
+        description: 'Help the Kona Shift Lead understand the shift from owning one position to owning the entire shift.',
+        estimatedMinutes: 30,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS: "Becoming a Kona Shift Lead means you are moving from being responsible primarily for your own position to helping own the entire shift. You are watching the Krew, the Makenna Experience, product, cleanliness, safety, speed, and what the business needs."',
+          'TEACH / DEMONSTRATE: Walk the floor and verbalize what you notice as the leader — line, bar, food, lobby/patio, Krew positioning, product readiness, and where support may be needed.',
+          'ASK: What is different about what you are looking at as a Kona Shift Lead versus when you are working one position?',
+          'OWN THE PRACTICE: Have the trainee complete the same floor scan and explain what they see and what they would address first.',
+          'WATCH & REINFORCE: Look for awareness beyond their own station, prioritization, visible leadership, and appropriate escalation.',
+        ],
+        trainerNotes: [
+          'Ground the why: they are now accountable for the full guest and Krew experience, not just their own work.',
+          'The floor scan exercise is the clearest way to surface their current awareness level.',
+          'If they only name product issues and miss Krew or guest signals, coach that gap specifically.',
+          'Look for whether they prioritize or just list.',
+          'Reinforce strong awareness immediately when you see it during normal operations.',
+        ],
+      },
+      {
+        id: 'ksl-2',
+        name: 'Makenna values, culture, and effective communication',
+        description: 'Build the Kona Shift Lead\'s ability to protect Makenna culture and give clear, respectful direction.',
+        estimatedMinutes: 30,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (culture): "Culture is not something we talk about only when things are going well. As the Kona Shift Lead, you help protect the way it feels to work and visit Makenna during your shift."',
+          'TEACH / DEMONSTRATE (culture): Connect Makenna Values & Culture to everyday behaviors — tone, respect, urgency, hospitality, accountability, teamwork, and how the Krew responds under pressure.',
+          'ASK (culture): What behaviors make a Krew Member or guest feel the Makenna culture? What behaviors take away from it?',
+          'OWN THE PRACTICE (culture): Have the trainee identify real examples of culture being strengthened or weakened during the shift.',
+          'TRAINER SAYS (communication): "Clear does not mean rude, and urgency does not mean panic. Your Krew should understand exactly what you need without feeling like you are yelling at them."',
+          'TEACH / DEMONSTRATE (communication): Teach clear direction using WHO + WHAT + WHEN + WHY. Example: "Maria, please restock cups and lids before the next rush. We are getting low on both." Practice respectful urgency and clean handoffs.',
+          'ASK (communication): How would you redirect someone who did not complete a task without embarrassing them?',
+          'OWN THE PRACTICE (communication): Give 3–5 floor scenarios and have the trainee practice giving clear, respectful direction.',
+        ],
+        trainerNotes: [
+          'Culture: coach culture in the moment — not in a classroom recap. Point to real behaviors as they happen.',
+          'Communication: WHO + WHAT + WHEN + WHY is the formula. Drill it until it sounds natural.',
+          'Redirect coaching: the goal is to correct the behavior, not the person. Watch for blame-language.',
+          'Reinforce when the trainee gives direction that the Krew actually follows without confusion.',
+        ],
+      },
+      {
+        id: 'ksl-3',
+        name: 'Guest connection, recovery, and creating the environment',
+        description: 'Equip the Kona Shift Lead to handle guest recovery situations and lead proactive environment walks.',
+        estimatedMinutes: 30,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (recovery): "When something goes wrong, our first goal is to take care of the guest and protect the Makenna Experience."',
+          'TEACH / DEMONSTRATE (recovery): Listen fully → acknowledge the concern → solve within authority → use a free drink card when appropriate → escalate safety, health, threatening behavior, or concerns outside their authority.',
+          'ASK (recovery): A guest says they have waited 15 minutes and their drink is wrong. What would you say and do?',
+          'OWN THE PRACTICE (recovery): Role-play guest recovery scenarios. The trainee leads the conversation while the trainer plays the guest.',
+          'TRAINER SAYS (environment): "The environment is part of the Makenna Experience. We should notice what the guest sees, hears, and feels before they have to tell us."',
+          'TEACH / DEMONSTRATE (environment): Lead a Makenna environment walk — cafe/patio, music, cleanliness, guest-facing areas, product presentation, and Krew energy.',
+          'ASK (environment): What do you see? What would you address first? Why?',
+          'OWN THE PRACTICE (environment): Have the trainee lead the environment walk. Do not immediately point things out — let them identify and prioritize.',
+        ],
+        trainerNotes: [
+          'Recovery: the trainee should feel empowered to solve within their authority, not freeze waiting for a manager.',
+          'Free drink cards are a tool, not a default. Coach when to use them vs. when a sincere conversation is enough.',
+          'Environment walk: let them lead without prompting. What they miss tells you exactly what to coach next.',
+        ],
+      },
+
+      // ── Section 2: Running the Shift ───────────────────────────────────
+      {
+        id: 'ksl-4',
+        name: 'Pre-shift check-in, deployment, and food safety ownership',
+        description: 'Build the Kona Shift Lead\'s ability to set up the shift, deploy the Krew dynamically, and own food safety outcomes.',
+        estimatedMinutes: 45,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (pre-shift): "A strong shift starts before the rush starts. Your pre-shift check-in gives the Krew clarity about what matters today."',
+          'TEACH / DEMONSTRATE (pre-shift): Use the pre-shift check-in card. Review priorities, staffing/deployment, product concerns, cleanliness/facility concerns, guest focus, and anything the Krew needs to know.',
+          'OWN THE PRACTICE (pre-shift): Have the trainee conduct the next pre-shift check-in using the card.',
+          'TRAINER SAYS (deployment): "Deployment is not putting names into positions and leaving them there. You are constantly matching the strength of your Krew to what the business needs."',
+          'TEACH / DEMONSTRATE (deployment): Watch guest traffic, bottlenecks, individual strengths, breaks, food production, bar demand, cleanliness, and changing volume.',
+          'ASK (deployment): If five guests walked in right now, where would our bottleneck be? What would you change?',
+          'OWN THE PRACTICE (deployment): During live business, have the trainee make and explain deployment adjustments.',
+          'WATCH & REINFORCE (deployment): Coach the reason behind the move, not only whether the final placement was correct.',
+          'TRAINER SAYS (food safety): "Delegating something does not remove your ownership of it."',
+          'TEACH / DEMONSTRATE (food safety): Walk Makenna\'s food-safety, temperature, sanitation, restroom, lobby, and cleaning standards. Show where standards/checks are located and how concerns are escalated. Do not substitute trainer preference for the approved SOP.',
+          'ASK (food safety): If you assign a cleaning or food-safety task, how do you verify it was completed correctly?',
+          'OWN THE PRACTICE (food safety): Have the trainee identify, assign or correct, and then verify a real cleanliness/readiness item.',
+        ],
+        trainerNotes: [
+          'Pre-shift: the check-in card is a tool, not a script. Coach the trainee to make it their own while hitting all required points.',
+          'Deployment: the goal is dynamic thinking, not a static chart. Coach the why behind every move.',
+          'Food safety: the ownership principle is the most important lesson here. If they assigned it and didn\'t verify, it wasn\'t done.',
+        ],
+      },
+      {
+        id: 'ksl-5',
+        name: 'Funds management and labor awareness',
+        description: 'Build the Kona Shift Lead\'s confidence and discipline around cash handling and labor decisions.',
+        estimatedMinutes: 30,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (funds): "Cash accountability is part of shift leadership. Slow down, follow the process, and never guess when money is involved."',
+          'TEACH / DEMONSTRATE (funds): Walk the approved Makenna process for tills, deposits, cash handling, refunds/voids, and accountability. Use current store procedures for any limits or approvals.',
+          'ASK (funds): What situations require you to stop and ask the Island Leader for support?',
+          'OWN THE PRACTICE (funds): Have the trainee perform the applicable cash-handling routines under observation.',
+          'TRAINER SAYS (labor): "Labor is not something we look at only when we are told it is high. A Kona Shift Lead should understand whether our coverage matches what the business needs."',
+          'TEACH / DEMONSTRATE (labor): Consider business volume, current coverage, upcoming breaks, expected traffic, and operational needs before recommending or making an adjustment. Keep labor decisions within Island Leader direction.',
+          'ASK (labor): What would you review before deciding that coverage should change?',
+          'OWN THE PRACTICE (labor): Have the trainee explain the business and recommend the next labor/deployment action before the trainer responds.',
+        ],
+        trainerNotes: [
+          'Funds: never skip a step in the cash process. If the trainee rushes or skips a verification, correct it immediately.',
+          'Labor: they should recommend and explain, not just act. Coach the thinking process first.',
+          'Authority limits: reinforce what requires Island Leader approval. The Kona Shift Lead should know when to escalate without being asked.',
+        ],
+      },
+
+      // ── Section 3: Inventory & Product Readiness ───────────────────────
+      {
+        id: 'ksl-6',
+        name: 'Inventory readiness, MarketMan, and pars & waste',
+        description: 'Build the Kona Shift Lead\'s ability to protect product availability, manage FIFO, and use MarketMan at the Kona level.',
+        estimatedMinutes: 30,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (inventory): "Inventory accuracy starts with what is physically in the store. Count what is actually here, not what you think should be here."',
+          'TEACH / DEMONSTRATE (inventory): Three questions: What do we have? What will we need? What action needs to happen now? Walk milks, syrups, cups/lids, food, prep, ice, backups, and storage. Demonstrate FIFO and date/rotation expectations.',
+          'ASK (inventory): What items could hurt the shift most if we discover we are low during a rush?',
+          'OWN THE PRACTICE (inventory): Have the trainee complete a product-readiness walk and identify shortages, overages, rotation concerns, and needed action.',
+          'TRAINER SAYS (MarketMan): "The system is only as accurate as the information we put into it."',
+          'TEACH / DEMONSTRATE (MarketMan): Show the applicable MarketMan workflow used by Makenna for inventory/count information. Teach only the access and actions the Kona Shift Lead is expected to own — ordering or approvals outside the role stay with the appropriate leader.',
+          'ASK (MarketMan): Where does the physical count end and the system process begin? What should you do if the numbers do not make sense?',
+          'OWN THE PRACTICE (MarketMan): Have the trainee complete the Kona-level MarketMan practice available at the store with trainer oversight.',
+          'TRAINER SAYS (pars): "Being ready does not mean overproducing. We want enough product for the business while protecting freshness and controlling waste."',
+          'TEACH / DEMONSTRATE (pars): Explain current pars, how usage/sales patterns affect readiness, how waste is recorded, and how overproduction creates unnecessary cost.',
+          'ASK (pars): What would make you increase or decrease what we prep during a shift?',
+          'OWN THE PRACTICE (pars): Review one real product category and have the trainee explain the appropriate prep/readiness decision.',
+        ],
+        trainerNotes: [
+          'Inventory walk: the trainee should identify issues independently. If they only see what you point to, that\'s the gap to coach.',
+          'MarketMan: teach only Kona-level access. Ordering authority stays with the Island Leader.',
+          'Pars: coach the thinking process — why we set pars where we do, and what changes them.',
+        ],
+      },
+
+      // ── Sections 4–5: Practice Shifts — Opening & Closing ──────────────
+      {
+        id: 'ksl-7',
+        name: 'Practice shifts — opening and closing',
+        description: 'The Kona Shift Lead progressively owns opening and closing routines using the current Makenna checklists.',
+        estimatedMinutes: 120,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (opening): "If we opened the doors right now, are we actually ready?"',
+          'TEACH / DEMONSTRATE (opening): Progress from trainer leads / Kona observes → Kona leads / trainer prompts → Kona owns / trainer observes. Opening sequence: Building → People → Product → Equipment → Cash → Environment → Ready for Guests. Use the current Makenna opening checklist for exact tasks.',
+          'ASK (opening): What could look complete on a checklist but still leave the store unready for guests?',
+          'OWN THE PRACTICE (opening): Have the Kona Shift Lead own an opening while narrating priorities and correcting anything they find.',
+          'WATCH & REINFORCE (opening): Do not rescue every small miss. Allow the trainee to notice and correct, unless safety or serious risk requires intervention.',
+          'TRAINER SAYS (closing): "Closing is not only ending today\'s shift. You are setting the next Krew up to succeed."',
+          'TEACH / DEMONSTRATE (closing): Use the current Makenna closing checklist. Demonstrate how to sequence cleaning, product/storage, cash, equipment, security, restocking, and the final handoff so the close stays organized.',
+          'ASK (closing): If you were opening tomorrow morning, would you be happy walking into this store?',
+          'OWN THE PRACTICE (closing): Have the Kona Shift Lead own a close and complete the final readiness/security walk.',
+          'WATCH & REINFORCE (closing): Coach both task completion and how effectively the trainee leads the Krew through the close.',
+        ],
+        trainerNotes: [
+          'Opening: the three-stage progression (observe → lead with prompts → own independently) is the key structure. Don\'t skip to independent ownership too fast.',
+          'Closing: the question "would you be happy opening this store tomorrow?" is a powerful self-audit tool. Coach it until they internalize it.',
+          'Both: resist rescuing small misses. The goal is a leader who notices and corrects, not one who needs you to.',
+        ],
+      },
+
+      // ── Section 6: Krew Growth Conversations + SOLVE ───────────────────
+      {
+        id: 'ksl-8',
+        name: 'Krew growth conversations and the SOLVE method',
+        description: 'Equip the Kona Shift Lead to coach recognition and redirection, and to use SOLVE for real-time operational problem-solving.',
+        estimatedMinutes: 45,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SAYS (coaching): "When you coach, talk about the behavior — not the person. Explain what you observed, reconnect them to the standard, and agree on what needs to happen next."',
+          'TEACH / DEMONSTRATE (coaching): Coach for both recognition and redirection. Keep the conversation specific, respectful, timely, and connected to a Makenna standard. Formal discipline or issues outside Kona authority are escalated to the Island Leader.',
+          'ASK (coaching): How would you coach a Krew Member who receives direction but repeats the same behavior?',
+          'OWN THE PRACTICE (coaching): Role-play — missed standard; leaving a position; excellent performance during a rush; repeated behavior after coaching.',
+          'TRAINER SAYS (SOLVE): "SOLVE keeps us from reacting emotionally or jumping to the first solution."',
+          'TEACH / DEMONSTRATE (SOLVE): S — Spot the Issue (identify the gap). O — Observe the Facts (gather facts before reacting). L — Look for Solutions (consider options, resources, and escalation). V — Verify & Take Action (choose the appropriate action and communicate it). E — Evaluate the Result (follow up; if it did not work, adjust and use SOLVE again).',
+          'ASK (SOLVE): It is 9:15. The line is building, food is behind, you are down one Krew Member, and a guest wants to speak with you. Walk me through SOLVE.',
+          'OWN THE PRACTICE (SOLVE): Use real shift situations and have the trainee verbalize SOLVE before the trainer gives an answer.',
+        ],
+        trainerNotes: [
+          'Coaching: the most common failure is making it personal. If the trainee says "you always" or "you never," redirect them to behavior language.',
+          'SOLVE: it only works if the trainee internalizes it, not if they recite it. Use real in-the-moment situations.',
+          'The 9:15 scenario is intentionally overwhelming — coach how they prioritize under pressure, not whether they handle everything at once.',
+        ],
+      },
+
+      // ── Section 7: Practice Shift — Lead the Floor ─────────────────────
+      {
+        id: 'ksl-9',
+        name: 'Practice shift — Lead the Floor',
+        description: 'The Kona Shift Lead owns the entire shift while the Island Leader observes and coaches.',
+        estimatedMinutes: 480,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER SET-UP: Tell the trainee: "You are the Kona Shift Lead today. I am here for safety, serious guest concerns, and situations outside your authority. Otherwise, I am going to let you lead."',
+          'TRAINER OBSERVES: Communication · Pre-shift check-in · Deployment and flexing · Guest awareness · Krew awareness · Product and quality · Food Safety & Cleanliness · Breaks/labor within direction · Coaching · Decision-making · Follow-through · Shift handoff.',
+          'COACHING RULE: Do not immediately rescue the trainee from every small operational problem. Allow them to recognize, prioritize, act, and follow up. Intervene only when safety, serious guest impact, policy, cash risk, or authority limits require it.',
+          'DEBRIEF QUESTIONS: What went well? / What would you do differently? / What did you notice too late? / What decision was hardest? / What would you change on your next shift? / What support do you still need?',
+        ],
+        trainerNotes: [
+          'This is the most important session. Your job is to observe and debrief, not to manage the shift for them.',
+          'The debrief is where the most learning happens. Give them time to reflect before you add your observations.',
+          'If you had to intervene, include that in the debrief without framing it as failure — frame it as the boundary of their current authority.',
+        ],
+      },
+
+      // ── Final: Two-Week Skill Check ────────────────────────────────────
+      {
+        id: 'ksl-10',
+        name: 'Two-week skill check and 30-day check-in',
+        description: 'Confirm the Kona Shift Lead\'s readiness and document the outcome. The skill check confirms learning, not introduces it.',
+        estimatedMinutes: 60,
+        criteriaChecklist: true,
+        competencyCriteria: [
+          'TRAINER STANDARD: The final skill check confirms learning, not introduces it. If any item surprises the Kona Shift Lead, return to training and practice before treating it as a readiness decision.',
+          'READY TO LEAD INDEPENDENTLY — Demonstrates required skills consistently and can lead within Kona Shift Lead authority.',
+          'READY WITH TARGETED COACHING — May lead with a documented follow-up plan for specific development needs.',
+          'ADDITIONAL PRACTICE REQUIRED — Specific skills must be practiced and rechecked before independent leadership.',
+          '30-DAY CHECK-IN: Review the skill check, strengths, opportunities, and feedback from practice shifts. Set 2–3 leadership goals, confirm the support plan, and establish ownership for follow-up.',
+        ],
+        trainerNotes: [
+          'The readiness decision is yours as the trainer. Document it clearly.',
+          'If the outcome is "Additional Practice Required," be specific about which skills and what the re-check will look like.',
+          'The 30-day check-in is not optional — schedule it before the trainee\'s first independent shift.',
+        ],
+      },
+    ],
+  },
 ];
 
 // ─── Helper utilities ──────────────────────────────────────────────────────

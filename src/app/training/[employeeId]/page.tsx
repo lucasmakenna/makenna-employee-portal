@@ -323,7 +323,7 @@ export default function TraineeProgress() {
         <div className="grid gap-4 lg:grid-cols-[260px_1fr]">
           {/* Sections rail */}
           <div className="card p-2">
-            {STATIONS.map((s) => {
+            {STATIONS.filter((s) => !s.trainerOnly || ['trainer', 'manager', 'admin'].includes(user?.role ?? '')).map((s) => {
               const sp = employee.trainingProgressByStation[s.id];
               const sCompleted = sp?.skillsCompleted.length ?? 0;
               const sPct = Math.round((sCompleted / s.skills.length) * 100);

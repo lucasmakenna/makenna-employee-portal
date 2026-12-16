@@ -263,6 +263,8 @@ export type TrainingStation = {
   skills: TrainingSkill[];
   contentVersion: number;
   updatedAt: string;
+  /** If true, only trainer/manager/admin roles can see this section. */
+  trainerOnly?: boolean;
 };
 
 export type TrainingSkill = {

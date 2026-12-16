@@ -106,7 +106,7 @@ export default function TrainingHub() {
             Sections
           </h2>
           <div className="grid gap-3 md:grid-cols-3 lg:grid-cols-6">
-            {STATIONS.map((s) => (
+            {STATIONS.filter((s) => !s.trainerOnly || ['trainer', 'manager', 'admin'].includes(user.role)).map((s) => (
               <Link
                 key={s.id}
                 href={`/training/stations/${s.id}`}

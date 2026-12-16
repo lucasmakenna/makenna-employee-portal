@@ -42,6 +42,14 @@ export default function StationDetailPage() {
     );
   }
 
+  if (station.trainerOnly && !['trainer', 'manager', 'admin'].includes(user?.role ?? '')) {
+    return (
+      <AppShell>
+        <p>You don&apos;t have access to this section.</p>
+      </AppShell>
+    );
+  }
+
   const trainees = employees.filter((e) => e.active && isInTraining(e));
 
   return (
